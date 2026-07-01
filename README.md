@@ -13,13 +13,12 @@ This project transforms raw transactional data from a clothing retailer into act
 
 ### 1. Inventory Forecasting (Winter Demand)
 * **The Finding:** The analysis revealed that Coats and Sweaters account for the vast majority of Q4 transaction volume, significantly outpacing accessories like scarves or gloves. 
-* **Strategic Recommendation:** The buying team should reallocate the Q4 open-to-buy budget to secure supply chains for heavy outerwear. Marketing should shift ad spend away from cold-weather accessories and focus exclusively on high-margin Coat and Sweater campaigns starting in late October.
+* **Strategic Recommendation:** The buying team should reallocate a portion of the Q4 budget to secure supply chains for heavy outerwear. Marketing should shift ad spend away from cold-weather accessories and focus exclusively on high-margin Coat and Sweater campaigns.
 
 ### 2. Checkout Optimization by Demographic
 * **The Finding:** There is a definitive generational divide in payment behaviors. Younger shoppers (under 25) rely heavily on peer-to-peer apps like Venmo, whereas older demographics (over 40) display a strict preference for traditional Credit Cards.
-* **Strategic Recommendation:** To maximize checkout conversions, the e-commerce team must eliminate checkout friction for younger demographics by prioritizing native mobile wallet integrations. Simultaneously, traditional card portals must remain highly visible to maintain the trust of mature, high-spending segments.
+* **Strategic Recommendation:** To maximize checkout conversions, the e-commerce team should consider eliminating checkout friction for younger demographics by prioritizing native mobile wallet integrations. Simultaneously, traditional card portals must remain highly visible to maintain the trust of mature, high-spending segments.
 
 ### 3. Geo-Targeting Loyal Customers
 * **The Finding:** Customer loyalty is highly regionalized, with the top 5 states accounting for the vast majority of all repeat purchases (customers with greater than zero previous purchases).
-* **Strategic Recommendation:** National retention campaigns are inefficient. The marketing team should pivot to geo-targeted VIP email campaigns, offering exclusive early-access sales or localized pop-up shop invitations strictly to these high-density regions.
-
+* **Strategic Recommendation:** National retention campaigns are possibly inefficient. The marketing team should look at pivoting to geo-targeted campaigns.
