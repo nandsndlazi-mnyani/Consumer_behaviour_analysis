@@ -23,7 +23,3 @@ This project transforms raw transactional data from a clothing retailer into act
 * **The Finding:** Customer loyalty is highly regionalized, with the top 5 states accounting for the vast majority of all repeat purchases (customers with greater than zero previous purchases).
 * **Strategic Recommendation:** National retention campaigns are inefficient. The marketing team should pivot to geo-targeted VIP email campaigns, offering exclusive early-access sales or localized pop-up shop invitations strictly to these high-density regions.
 
-
-FROM customer_behavior
-GROUP BY age_group, payment_method
-ORDER BY age_group ASC, total_users DESC;
